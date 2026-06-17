@@ -1,0 +1,15 @@
+for 1st time users of git
+go to folder path --> cmd
+1.  git config --global user.name "Ishita27-dev"
+2.  git config --global user.email "ishitasraut27@gmail.com"
+
+optional- for set command lines for easy reading
+git config --global color.ui auto
+
+3. git init
+4. git remote add origin https://github.com/Ishita27-dev/GitDemo.git
+
+jar git repo madhli file vs madhe pan havi asel eg.readme.md tr he steps
+1. vs chya terminal or cmd madhe
+2. git pull origin main
+ithe main he origin aahe jya madhe ti file aahe
