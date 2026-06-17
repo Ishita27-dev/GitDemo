@@ -13,3 +13,16 @@ jar git repo madhli file vs madhe pan havi asel eg.readme.md tr he steps
 1. vs chya terminal or cmd madhe
 2. git pull origin main
 ithe main he origin aahe jya madhe ti file aahe
+
+to see the status of application - git status
+to add the file - git add file_name 
+                  git add .            - to add all files
+        stucked : does not have commit checkout
+        ans - deleting hidden .git file from folder
+              rm -r -force "Funda of Web/.git"
+git status
+git commit -m "Commit_Message"
+git push
+    git push --set-upstream origin master        - run this will be visible in terminal after prush command
+after this the files got added in master branch if we want to add in main branch not separate branch then-
+pull req on github 
